@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="5subscription.css">
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <input type="checkbox" id="navtoggle" class="nav-toggle" hidden>
+
+            <h1 class="logo"><a href="1main.html">Fruiti</a></h1>
+
+            <label for="navtoggle" class="ham" aria-label="메뉴 열기/닫기">
+                <span class="top"></span>
+                <span class="mid"></span>
+                <span class="bottom"></span>
+            </label>
+            <nav class="side-nav">
+                <ul>
+                    <li><a href="2fruit.html">과일 찾기</a></li>
+                    <li><a href="3calendar.html">제철 캘린더</a></li>
+                    <li><a href="4drink.html">나만의 음료 만들기</a></li>
+                    <li><a href="5subscription.html">정기배송</a></li>
+                    <li><a href="6cart.html">장바구니</a></li>
+                </ul>
+            </nav>
+        </header>
+
+
+
+
+        <section class="sub-page">
+            <h1>정기배송</h1>
+            <p class="sub-desc">계절마다 가장 맛있는 과일을, 정해진 날 문 앞으로 보내드려요.</p>
+
+            <ul class="sub-benefits">
+                <li>
+                    <strong>최대 15% 할인</strong>
+                    <span>주기가 짧을수록 더 저렴해요.</span>
+                </li>
+                <li>
+                    <strong>배송비 무료</strong>
+                    <span>정기배송은 배송비가 없어요.</span>
+                </li>
+                <li>
+                    <strong>언제든 변경</strong>
+                    <span>건너뛰기, 일시정지, 해지가 모두 가능해요.</span>
+                </li>
+            </ul>
+
+            <!-- 상태 제어용 라디오 버튼 (숨김) -->
+            <input type="radio" name="cycle" id="c-1w" hidden>
+            <input type="radio" name="cycle" id="c-2w" checked hidden>
+            <input type="radio" name="cycle" id="c-1m" hidden>
+
+            <input type="radio" name="box" id="box-s" hidden>
+            <input type="radio" name="box" id="box-m" checked hidden>
+            <input type="radio" name="box" id="box-l" hidden>
+
+            <input type="radio" name="taste" id="t-season" checked hidden>
+            <input type="radio" name="taste" id="t-sweet" hidden>
+            <input type="radio" name="taste" id="t-sour" hidden>
+
+            <div class="sub-builder">
+                <!-- 왼쪽 3단계 선택 영역 -->
+                <div class="sub-left">
+                    <div class="sub-step">
+                        <h2><span class="step-badge">1</span> 얼마나 자주 받으실래요?</h2>
+                        <div class="opt-grid">
+                            <label for="c-1w" class="opt-card">
+                                <strong>매주</strong>
+                                <span>한 주도 빠짐없이</span>
+                                <em class="sale">15% 할인</em>
+                            </label>
+                            <label for="c-2w" class="opt-card">
+                                <strong>2주마다</strong>
+                                <span>든든한 중간 주기</span>
+                                <em class="sale">10% 할인</em>
+                            </label>
+                            <label for="c-1m" class="opt-card">
+                                <strong>매월</strong>
+                                <span>부담 없이 시작</span>
+                                <em class="sale">5% 할인</em>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="sub-step">
+                        <h2><span class="step-badge">2</span> 박스 크기를 고르세요</h2>
+                        <div class="opt-grid">
+                            <label for="box-s" class="opt-card">
+                                <div class="dots"><i class="d1"></i><i class="d2"></i></div>
+                                <strong>S</strong>
+                                <span>2~3종 · 약 2kg · 1~2인</span>
+                                <span class="org-price">정가 19,000원</span>
+                                <b class="price">17,100원 / 회</b>
+                            </label>
+                            <label for="box-m" class="opt-card">
+                                <div class="dots"><i class="d1"></i><i class="d2"></i><i class="d3"></i></div>
+                                <strong>M</strong>
+                                <span>3~4종 · 약 4kg · 2~3인</span>
+                                <span class="org-price">정가 32,000원</span>
+                                <b class="price">28,800원 / 회</b>
+                            </label>
+                            <label for="box-l" class="opt-card">
+                                <div class="dots"><i class="d1"></i><i class="d2"></i><i class="d3"></i><i class="d4"></i></div>
+                                <strong>L</strong>
+                                <span>4~5종 · 약 6kg · 4인 이상</span>
+                                <span class="org-price">정가 45,000원</span>
+                                <b class="price">40,500원 / 회</b>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="sub-step">
+                        <h2><span class="step-badge">3</span> 어떤 과일이 좋으세요?</h2>
+                        <div class="opt-grid">
+                            <label for="t-season" class="opt-card">
+                                <strong>제철 모음</strong>
+                                <span>지금 가장 맛있는 과일로</span>
+                            </label>
+                            <label for="t-sweet" class="opt-card">
+                                <strong>달콤 위주</strong>
+                                <span>당도 높은 과일 중심</span>
+                            </label>
+                            <label for="t-sour" class="opt-card">
+                                <strong>상큼 위주</strong>
+                                <span>새콤한 과일 중심</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 오른쪽 요약 박스 (스크롤 시 고정) -->
+                <aside class="sub-right">
+                    <h2>내 정기배송</h2>
+
+                    <div class="sum-row">
+                        <span>배송 주기</span>
+                        <strong>
+                            <span class="v-c1w">매주</span>
+                            <span class="v-c2w">2주마다</span>
+                            <span class="v-c1m">매월</span>
+                        </strong>
+                    </div>
+
+                    <div class="sum-row">
+                        <span>박스</span>
+                        <strong>
+                            <span class="v-bs">S · 약 2kg</span>
+                            <span class="v-bm">M · 약 4kg</span>
+                            <span class="v-bl">L · 약 6kg</span>
+                        </strong>
+                    </div>
+
+                    <div class="sum-row">
+                        <span>구성</span>
+                        <strong>
+                            <span class="v-ts">제철 모음</span>
+                            <span class="v-tw">달콤 위주</span>
+                            <span class="v-tr">상큼 위주</span>
+                        </strong>
+                    </div>
+
+                    <div class="sum-row">
+                        <span>배송 요일</span>
+                        <strong>목요일</strong>
+                    </div>
+
+                    <div class="sum-row">
+                        <span>배송비</span>
+                        <strong>무료</strong>
+                    </div>
+
+                    <div class="sum-total">
+                        <strong>1회 결제 금액</strong>
+                        <strong>
+                            <span class="v-bs">17,100원</span>
+                            <span class="v-bm">28,800원</span>
+                            <span class="v-bl">40,500원</span>
+                        </strong>
+                    </div>
+
+                    <a href="cart.html" class="btn-start">정기배송 시작하기</a>
+                    <p class="sum-note">다음 배송 3일 전까지 건너뛰기·변경·해지할 수 있어요.</p>
+                </aside>
+            </div>
+
+            <!-- 하단 자주 묻는 질문 -->
+            <div class="faq-section">
+                <h2>자주 묻는 질문</h2>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq1" checked hidden>
+                    <label for="faq1">과일 구성은 어떻게 정해지나요?</label>
+                    <p>그 주에 가장 맛있는 제철 과일을 당도 검수 후 골라 담아요. 구성은 배송 전에 알림으로 알려드려요.</p>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq2" checked hidden>
+                    <label for="faq2">못 먹는 과일이 있어요</label>
+                    <p>주문할 때 배송 메모에 남기시면 해당 과일을 빼고 구성해요.</p>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq3" checked hidden>
+                    <label for="faq3">배송을 건너뛰거나 해지할 수 있나요?</label>
+                    <p>다음 배송 3일 전까지 건너뛰기, 일시정지, 해지가 가능해요. 위약금은 없어요.</p>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq4" checked hidden>
+                    <label for="faq4">결제는 언제 되나요?</label>
+                    <p>배송 전날 등록하신 결제 수단으로 자동 결제돼요.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!--푸터-->
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Fruiti</a>
+                    <p>한 알의 과일에도 계절의 시간을 담습니다.</p>
+                    <a href="tel:1588-0000" class="footer-cs-tel">1588-0000</a>
+                    <p class="footer-cs-time">
+                        09:00 ~ 18:00 (점심 12:00 ~ 13:00)<br>
+                        연중무휴
+                    </p>
+                </div>
+
+                <div>
+                    <h3>쇼핑</h3>
+                    <ul>
+                        <li><a href="#">과일 찾기</a></li>
+                        <li><a href="#">제철 캘린더</a></li>
+                        <li><a href="#">음료 만들기</a></li>
+                        <li><a href="#">정기배송</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>안내</h3>
+                    <ul>
+                        <li><a href="#">배송 안내</a></li>
+                        <li><a href="#">과일 보관법</a></li>
+                        <li><a href="#">장바구니</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>소식 받기</h3>
+                    <div class="footer-sns">
+                        <a href="#">인스타그램</a>
+                        <a href="#">카카오톡 채널</a>
+                        <a href="#">블로그</a>
+                    </div>
+                    <p>
+                        제철 과일 소식과 할인 정보를 가장 먼저 전해드려요.
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-biz">
+                    <p>
+                        <strong>Fruiti</strong> | 대표 손윤하 | 사업자등록번호 000-00-00000 | 통신판매업신고 제0000-서울00-0000호
+                    </p>
+                    <p>
+                        경기도 의왕시 계원대학로 66 (디자인관, 5층) | 이메일 Kaywon@example.com | 고객센터 1588-0000
+                    </p>
+                </div>
+
+                <ul class="footer-policy">
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보처리방침</a></li>
+                    <li><a href="#">정기배송 이용안내</a></li>
+                    <li><a href="#">교환·환불 안내</a></li>
+                </ul>
+
+                <p class="footer-copy">© 2026 Fruiti과일. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

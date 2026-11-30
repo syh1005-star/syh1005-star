@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="2fruit.css">
+</head>
+<body>
+    <div id="wrap">
+        <!-- 헤더 -->
+        <header>
+            <input type="checkbox" id="navtoggle" class="nav-toggle" hidden>
+
+            <h1 class="logo"><a href="1main.html">Fruiti</a></h1>
+
+            <label for="navtoggle" class="ham" aria-label="메뉴 열기/닫기">
+                <span class="top"></span>
+                <span class="mid"></span>
+                <span class="bottom"></span>
+            </label>
+
+            <nav class="side-nav" aria-label="사이드 메뉴">
+                <ul>
+                    <li><a href="2fruit.html">과일 찾기</a></li>
+                    <li><a href="3calendar.html">제철 캘린더</a></li>
+                    <li><a href="4drink.html">나만의 음료 만들기</a></li>
+                    <li><a href="5subscription.html">정기배송</a></li>
+                    <li><a href="6cart.html">장바구니</a></li>
+                </ul>
+            </nav>
+        </header>
+
+
+
+
+
+
+
+
+
+
+        <!--과일 찾기-->
+        <section class="fruit-explore">
+            <h1>과일 탐색</h1>
+            <p class="sub">카드에 마우스를 올리면 당도와 영양 정보가 보여요. 모바일은 카드를 탭하세요.</p>
+
+            <!-- 카테고리 필터용 라디오 (숨김) -->
+            <input type="radio" name="cat" id="cat-all" checked hidden>
+            <input type="radio" name="cat" id="cat-season" hidden>
+            <input type="radio" name="cat" id="cat-kr" hidden>
+            <input type="radio" name="cat" id="cat-imp" hidden>
+
+            <!-- 필터 버튼 -->
+            <div class="filter-btns">
+                <label for="cat-all">전체</label>
+                <label for="cat-season">제철</label>
+                <label for="cat-kr">국산</label>
+                <label for="cat-imp">수입</label>
+            </div>
+
+            <!-- 과일 카드 목록 (4열 그리드) -->
+            <div class="fruit-grid">
+                <!-- 1. 딸기 -->
+                <article class="fruit-card is-season is-kr">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-pink"><img src="img/strawberry.png" alt="딸기"></div>
+                            <div class="card-txt">
+                                <h3>딸기</h3>
+                                <p>12,000원 · 500g</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>딸기</h3>
+                            <span>당도</span>
+                            <strong>12 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>32 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 C · 엽산 · K</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. 복숭아 -->
+                <article class="fruit-card is-season is-kr">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-peach"><img src="img/peach.png" alt="복숭아"></div>
+                            <div class="card-txt">
+                                <h3>복숭아</h3>
+                                <p>15,000원 · 1kg</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>복숭아</h3>
+                            <span>당도</span>
+                            <strong>13 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>39 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 A · C · 식이섬유</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. 샤인머스캣 -->
+                <article class="fruit-card is-season is-kr">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-purple"><img src="img/grape.png" alt="샤인머스캣"></div>
+                            <div class="card-txt">
+                                <h3>샤인머스캣</h3>
+                                <p>22,000원 · 1kg</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>샤인머스캣</h3>
+                            <span>당도</span>
+                            <strong>18 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>69 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 B6 · C · 칼륨</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. 감귤 -->
+                <article class="fruit-card is-season is-kr">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-yellow"><img src="img/orange.png" alt="감귤"></div>
+                            <div class="card-txt">
+                                <h3>감귤</h3>
+                                <p>9,000원 · 1kg</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>감귤</h3>
+                            <span>당도</span>
+                            <strong>11 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>47 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 C · 구연산 · 베타카로틴</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. 사과 -->
+                <article class="fruit-card is-kr">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-red"><img src="img/apple.png" alt="사과"></div>
+                            <div class="card-txt">
+                                <h3>사과</h3>
+                                <p>14,000원 · 1.5kg</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>사과</h3>
+                            <span>당도</span>
+                            <strong>14 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>52 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 C · 펙틴 · 칼륨</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. 수박 -->
+                <article class="fruit-card is-season is-kr">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-green"><img src="img/watermelon.png" alt="수박"></div>
+                            <div class="card-txt">
+                                <h3>수박</h3>
+                                <p>19,000원 · 1통</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>수박</h3>
+                            <span>당도</span>
+                            <strong>12 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>30 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>라이코펜 · 비타민 A · C</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. 망고 (수입) -->
+                <article class="fruit-card is-imp">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-yellow"><img src="img/mango.png" alt="망고"></div>
+                            <div class="card-txt">
+                                <h3>애플망고</h3>
+                                <p>24,000원 · 1kg</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>애플망고</h3>
+                            <span>당도</span>
+                            <strong>16 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>60 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 A · C · 엽산</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. 바나나 (수입) -->
+                <article class="fruit-card is-imp">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img bg-peach"><img src="img/banana.png" alt="바나나"></div>
+                            <div class="card-txt">
+                                <h3>스위트 바나나</h3>
+                                <p>6,500원 · 1송이</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h3>스위트 바나나</h3>
+                            <span>당도</span>
+                            <strong>19 <small>Brix</small></strong>
+                            <span>100g당 칼로리</span>
+                            <strong>89 <small>kcal</small></strong>
+                            <span>주요 비타민</span>
+                            <p>비타민 B6 · 칼륨 · 마그네슘</p>
+                            <a href="cart.html" class="btn-add">장바구니 담기</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!--푸터-->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">Fruiti</a>
+                        <p class="footer-tagline">한 알의 과일에도 계절의 시간을 담습니다.</p>
+                        <a href="tel:1588-0000" class="footer-cs-tel">1588-0000</a>
+                        <p class="footer-cs-time">
+                            09:00 ~ 18:00 (점심 12:00 ~ 13:00)<br>
+                            연중무휴
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h3 class="footer-heading">쇼핑</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">과일 찾기</a></li>
+                            <li><a href="#">제철 캘린더</a></li>
+                            <li><a href="#">음료 만들기</a></li>
+                            <li><a href="#">정기배송</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3 class="footer-heading">안내</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">배송 안내</a></li>
+                            <li><a href="#">과일 보관법</a></li>
+                            <li><a href="#">장바구니</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3 class="footer-heading">소식 받기</h3>
+                        <div class="footer-sns">
+                            <a href="#" class="sns-pill">인스타그램</a>
+                            <a href="#" class="sns-pill">카카오톡 채널</a>
+                            <a href="#" class="sns-pill">블로그</a>
+                        </div>
+                        <p class="footer-sns-desc">
+                            제철 과일 소식과 할인 정보를 가장 먼저 전해드려요.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-biz">
+                        <p>
+                            <strong>Fruiti</strong> | 대표 손윤하 | 사업자등록번호 000-00-00000 | 통신판매업신고 제0000-서울00-0000호
+                        </p>
+                        <p>
+                            경기도 의왕시 계원대학로 66 (디자인관, 5층) | 이메일 Kaywon@example.com | 고객센터 1588-0000
+                        </p>
+                    </div>
+
+                    <ul class="footer-policy">
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">정기배송 이용안내</a></li>
+                        <li><a href="#">교환·환불 안내</a></li>
+                    </ul>
+
+                    <p class="footer-copy">© 2026 Fruiti과일. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
